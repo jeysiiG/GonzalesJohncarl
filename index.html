@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2024 Calendar</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      scroll-snap-type: y mandatory;
+      overflow-y: scroll;
+      height: 100vh;
+    }
+    section.month {
+      min-height: 100vh;
+      padding: 20px;
+      color: #fff;
+      text-align: center;
+      scroll-snap-align: start;
+      background-size: cover;
+      background-position: center;
+    }
+    h2 { margin-bottom: 10px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: rgba(0,0,0,0.5);
+    }
+    th, td {
+      border: 1px solid #fff;
+      padding: 8px;
+      text-align: center;
+    }
+    ul { margin-top: 10px; list-style: none; }
+    li { margin: 4px 0; }
+
+    /* Responsive */
+    table { font-size: clamp(12px, 2vw, 16px); }
+    @media (max-width: 600px) {
+      th, td { padding: 5px; font-size: 12px; }
+      h2 { font-size: 18px; }
+      ul { font-size: 14px; }
+    }
+
+    /* Backgrounds */
+    .bg-jan { background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJUqLatWynOXNgalVO2rtE4r7eQt87Dvl9afN4KNy6F24AdF3QV8XplkHVIngLw8l_ikI&usqp=CAU'); }
+    .bg-feb { background-image: url('https://wallpapers.com/images/hd/february-background-1920-x-1080-3oe0tr1wv6l2m48i.jpg'); }
+    .bg-mar { background-image: url('https://wallpapers.com/images/high/march-desktop-wp0qzjx8i5il9e7z.webp'); }
+  </style>
+</head>
+<body>
+
+  <!-- JANUARY -->
+  <section class="month bg-jan">
+    <h2>January 2024</h2>
+    <table>
+      <tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr>
+      <tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+      <tr><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
+      <tr><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
+      <tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td></tr>
+      <tr><td>28</td><td>29</td><td>30</td><td>31</td><td></td><td></td><td></td></tr>
+    </table>
+    <ul>
+      <li>Jan 1 - New Year's Day</li>
+    </ul>
+  </section>
+
+  <!-- FEBRUARY -->
+  <section class="month bg-feb">
+    <h2>February 2024</h2>
+    <table>
+      <tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr>
+      <tr><td></td><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td></tr>
+      <tr><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+      <tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr>
+      <tr><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr>
+      <tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td></td><td></td></tr>
+    </table>
+    <ul>
+      <li>Feb 10 - Chinese New Year</li>
+      <li>Feb 25 - EDSA People Power Revolution</li>
+    </ul>
+  </section>
+
+  <!-- MARCH -->
+  <section class="month bg-mar">
+    <h2>March 2024</h2>
+    <table>
+      <tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td>1</td><td>2</td></tr>
+      <tr><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
+      <tr><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr>
+      <tr><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr>
+      <tr><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr>
+      <tr><td>31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+    <ul>
+      <li>Mar 28 - Maundy Thursday</li>
+      <li>Mar 29 - Good Friday</li>
+      <li>Mar 30 - Black Saturday</li>
+    </ul>
+  </section>
+
+</body>
+</html>
